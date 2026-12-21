@@ -10,20 +10,20 @@ Hands-on lab covering Microsoft 365, Entra ID and Intune. Synchronized with the 
 
 **Endpoint:** Windows 11 Enterprise, Entra Joined, Intune Managed 
 
-**Policy:** Compliance, Conditional Access, MFA
+**Policies:** Compliance, Conditional Access, MFA
 
 **Apps:** 7-Zip deployed via Intune
 
 
 ### Organizational Structure
 
-**Accounts:** 6 Standard users, 1 Administrator
+**Accounts:** `6 Standard users`, `1 Administrator`
 
 **Security Groups:** Dynamic: `SG-IT`, `SG-Sales`, `SG-Marketing`, `SG-Finance` | Assigned: `Intune-Test-Devices`
 
 **Roles:** `Global Administrator`, `Directory Readers`
 
-**Policy Scope:** Applying to all: MFA, Require Compliant Device
+**Policy Scope:** Applying to all: `MFA`, `Require Compliant Device`
 
 
 ### Screenshots
